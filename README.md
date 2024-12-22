@@ -72,6 +72,8 @@ TRIALS = [
 ]
 ```
 
+Many predefined sets of trials can be found in the `trial_sets` subpackage.
+
 ### Plots
 
 Plots are configured manually in the `main.py` file. By specifying the values of `X_AXIS`, `Y_AXIS` and `PLOT_TITLE` 
