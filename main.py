@@ -20,7 +20,7 @@ FILENAME = "increasing_rec_k"
 X_AXIS = "hll_b"
 Y_AXIS = "avg_estimate"
 Y_AXIS_ALT = "cardinality"
-TITLE = "Cardinality Estimates vs Buckets/List size"
+PLOT_TITLE = "Cardinality Estimates vs Buckets/List size"
 PLOT = True
 
 FILE_REPLACE = False
@@ -28,7 +28,7 @@ FILE_REPLACE = False
 STORE_STREAM = True
 
 
-TRIALS = INCREASING_HLL_REPS
+TRIALS = INCREASING_HLL_B_FILE
 
 
 def generate_test_stream(alpha, n, N):
@@ -105,8 +105,8 @@ def main():
         "-t",
         "--title",
         help="Title for the plot",
-        required=("plot" in sys.argv or PLOT) and TITLE is None,
-        default=TITLE,
+        required=("plot" in sys.argv or PLOT) and PLOT_TITLE is None,
+        default=PLOT_TITLE,
     )
 
     args = parser.parse_args()
